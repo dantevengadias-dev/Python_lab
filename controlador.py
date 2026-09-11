@@ -30,10 +30,17 @@ class Tela:
         for i in dicionario:
             texto = texto + i
         self.lbl_lista.set_text(texto)
+
+
+    def subtotal(self, componente = None, dados = None):
         subtotal = self.conta.subtotal
         self.lbl_resultado.set_text('subtotal = ', subtotal)
+
+    def servico(self, componente = None, dados = None):
         servico = self.conta.valor_servico
         self.lbl_resultado.set_text(self.lbl_resultado.get_text(),'servico = ', servico)
+
+    def total(self, componente = None, dados = None):
         total = self.conta.total
         self.lbl_resultado.set_text(self.lbl_resultado.get_text(),'total = ', total)
 
@@ -43,4 +50,3 @@ class Tela:
 
     def ao_destruir(self, componente = None, dados = None):
         Gtk.main.quit()
-
